@@ -1,0 +1,1011 @@
+[
+  {
+    "name": "City Palace",
+    "city": "Udaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "region": "West India",
+    "category": "Historical",
+    "description": "A magnificent palace complex overlooking Lake Pichola in Udaipur.",
+    "image": "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=1200&q=85",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "palace",
+      "lake",
+      "heritage",
+      "udaipur"
+    ]
+  },
+  {
+    "name": "Hawa Mahal",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "region": "West India",
+    "category": "Historical",
+    "description": "The famous Palace of Winds, known for its beautiful pink facade and windows.",
+    "image": "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=1200&q=85",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "palace",
+      "architecture",
+      "jaipur",
+      "heritage"
+    ]
+  },
+  {
+    "name": "Jantar Mantar",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "region": "West India",
+    "category": "Historical",
+    "description": "A UNESCO World Heritage astronomical observatory featuring historic instruments.",
+    "image": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1200&q=85",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "observatory",
+      "history",
+      "jaipur"
+    ]
+  },
+  {
+    "name": "Taj Mahal",
+    "city": "Agra",
+    "state": "Uttar Pradesh",
+    "country": "India",
+    "region": "North India",
+    "category": "Historical",
+    "description": "An iconic white marble monument and UNESCO World Heritage Site.",
+    "image": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1200&q=85",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "taj mahal",
+      "monument",
+      "agra",
+      "heritage"
+    ]
+  },
+  {
+    "name": "Manali",
+    "city": "Manali",
+    "state": "Himachal Pradesh",
+    "country": "India",
+    "region": "North India",
+    "category": "Hill Station",
+    "description": "A popular mountain destination surrounded by Himalayan landscapes.",
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1200&q=85",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "March to June",
+    "entryFee": "Varies by attraction",
+    "tags": [
+      "mountains",
+      "snow",
+      "adventure",
+      "manali"
+    ]
+  },
+  {
+    "name": "Dal Lake",
+    "city": "Srinagar",
+    "state": "Jammu and Kashmir",
+    "country": "India",
+    "region": "North India",
+    "category": "Nature",
+    "description": "A scenic lake famous for houseboats and traditional shikara rides.",
+    "image": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=1200&q=85",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "April to October",
+    "entryFee": "Varies by activity",
+    "tags": [
+      "lake",
+      "shikara",
+      "srinagar",
+      "nature"
+    ]
+  },
+  {
+    "name": "Backwaters",
+    "city": "Alappuzha",
+    "state": "Kerala",
+    "country": "India",
+    "region": "South India",
+    "category": "Nature",
+    "description": "Beautiful waterways surrounded by palm trees and traditional houseboats.",
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=85",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Varies by boat",
+    "tags": [
+      "backwaters",
+      "houseboat",
+      "kerala",
+      "nature"
+    ]
+  },
+  {
+    "name": "Mysore Palace",
+    "city": "Mysuru",
+    "state": "Karnataka",
+    "country": "India",
+    "region": "South India",
+    "category": "Historical",
+    "description": "A grand royal palace known for its Indo-Saracenic architecture.",
+    "image": "https://images.unsplash.com/photo-1600100397608-f010e9c9d6e5?auto=format&fit=crop&w=1200&q=85",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "palace",
+      "royal",
+      "mysore",
+      "heritage"
+    ]
+  },
+  {
+    "name": "Goa Beaches",
+    "city": "Panaji",
+    "state": "Goa",
+    "country": "India",
+    "region": "West India",
+    "category": "Beach",
+    "description": "Explore Goa's coastline, beaches, Portuguese heritage and lively culture.",
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=85",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "November to February",
+    "entryFee": "Varies by activity",
+    "tags": [
+      "beach",
+      "goa",
+      "coast",
+      "relaxation"
+    ]
+  },
+  {
+    "name": "Victoria Memorial",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "country": "India",
+    "region": "East India",
+    "category": "Historical",
+    "description": "A white marble monument and museum surrounded by landscaped gardens.",
+    "image": "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=85",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "museum",
+      "kolkata",
+      "heritage"
+    ]
+  },
+  {
+    "name": "Khajuraho Temples",
+    "city": "Khajuraho",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "region": "Central India",
+    "category": "Historical",
+    "description": "A UNESCO World Heritage group of temples famous for intricate stone carvings.",
+    "image": "https://images.unsplash.com/photo-1606293926075-69a00dbfde81?auto=format&fit=crop&w=1200&q=85",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "temple",
+      "architecture",
+      "heritage"
+    ]
+  },
+  {
+    "name": "Kaziranga National Park",
+    "city": "Kohora",
+    "state": "Assam",
+    "country": "India",
+    "region": "Northeast India",
+    "category": "Wildlife",
+    "description": "A renowned wildlife park known for its one-horned rhinoceroses.",
+    "image": "https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=85",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "November to April",
+    "entryFee": "Check locally",
+    "tags": [
+      "wildlife",
+      "national park",
+      "assam",
+      "nature"
+    ]
+  },
+  {
+    "name": "Amber Fort",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "region": "North India",
+    "category": "Historical",
+    "description": "A majestic hilltop fort known for its artistic Hindu-style elements and grand courtyards.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "fort",
+      "heritage",
+      "jaipur"
+    ]
+  },
+  {
+    "name": "Jaisalmer Fort",
+    "city": "Jaisalmer",
+    "state": "Rajasthan",
+    "country": "India",
+    "region": "North India",
+    "category": "Historical",
+    "description": "A living golden sandstone fort rising above the Thar Desert.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "November to February",
+    "entryFee": "Check locally",
+    "tags": [
+      "fort",
+      "desert",
+      "jaisalmer"
+    ]
+  },
+  {
+    "name": "Mehrangarh Fort",
+    "city": "Jodhpur",
+    "state": "Rajasthan",
+    "country": "India",
+    "region": "North India",
+    "category": "Historical",
+    "description": "An impressive hilltop fort overlooking the blue houses of Jodhpur.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "fort",
+      "heritage",
+      "jodhpur"
+    ]
+  },
+  {
+    "name": "Ranthambore National Park",
+    "city": "Sawai Madhopur",
+    "state": "Rajasthan",
+    "country": "India",
+    "region": "North India",
+    "category": "Wildlife",
+    "description": "A famous wildlife reserve known for its Bengal tigers and historic surroundings.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "October to June",
+    "entryFee": "Check locally",
+    "tags": [
+      "wildlife",
+      "tiger",
+      "safari"
+    ]
+  },
+  {
+    "name": "Golden Temple",
+    "city": "Amritsar",
+    "state": "Punjab",
+    "country": "India",
+    "region": "North India",
+    "category": "Religious",
+    "description": "A revered Sikh shrine famous for its golden architecture and peaceful sacred pool.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Free entry",
+    "tags": [
+      "temple",
+      "sikh",
+      "amritsar"
+    ]
+  },
+  {
+    "name": "Rishikesh",
+    "city": "Rishikesh",
+    "state": "Uttarakhand",
+    "country": "India",
+    "region": "North India",
+    "category": "Adventure",
+    "description": "A riverside destination known for yoga, spiritual experiences and adventure activities.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "September to April",
+    "entryFee": "Varies by activity",
+    "tags": [
+      "river",
+      "yoga",
+      "rafting"
+    ]
+  },
+  {
+    "name": "Brihadeeswarar Temple",
+    "city": "Thanjavur",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "region": "South India",
+    "category": "Religious",
+    "description": "A magnificent Chola-era temple famous for its towering vimana and stone architecture.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "temple",
+      "chola",
+      "heritage"
+    ]
+  },
+  {
+    "name": "Meenakshi Amman Temple",
+    "city": "Madurai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "region": "South India",
+    "category": "Religious",
+    "description": "A historic temple known for its colourful towers and intricate sculptures.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "temple",
+      "architecture",
+      "madurai"
+    ]
+  },
+  {
+    "name": "Ooty",
+    "city": "Ooty",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "region": "South India",
+    "category": "Hill Station",
+    "description": "A popular hill station surrounded by tea gardens, hills and scenic valleys.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "October to June",
+    "entryFee": "Varies by activity",
+    "tags": [
+      "hill station",
+      "tea gardens",
+      "nature"
+    ]
+  },
+  {
+    "name": "Hampi",
+    "city": "Hampi",
+    "state": "Karnataka",
+    "country": "India",
+    "region": "South India",
+    "category": "Historical",
+    "description": "A UNESCO World Heritage Site featuring the remarkable ruins of the Vijayanagara Empire.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to February",
+    "entryFee": "Varies by monument",
+    "tags": [
+      "unesco",
+      "ruins",
+      "heritage"
+    ]
+  },
+  {
+    "name": "Coorg",
+    "city": "Madikeri",
+    "state": "Karnataka",
+    "country": "India",
+    "region": "South India",
+    "category": "Hill Station",
+    "description": "A scenic hill destination known for coffee plantations, forests and waterfalls.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Varies by activity",
+    "tags": [
+      "coffee",
+      "hill station",
+      "nature"
+    ]
+  },
+  {
+    "name": "Munnar",
+    "city": "Munnar",
+    "state": "Kerala",
+    "country": "India",
+    "region": "South India",
+    "category": "Hill Station",
+    "description": "A beautiful hill destination famous for rolling tea plantations and mist-covered hills.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "September to March",
+    "entryFee": "Varies by attraction",
+    "tags": [
+      "tea gardens",
+      "mountains",
+      "nature"
+    ]
+  },
+  {
+    "name": "Charminar",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "country": "India",
+    "region": "South India",
+    "category": "Historical",
+    "description": "An iconic monument in Hyderabad, recognised for its four grand minarets.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to February",
+    "entryFee": "Check locally",
+    "tags": [
+      "monument",
+      "heritage",
+      "hyderabad"
+    ]
+  },
+  {
+    "name": "Konark Sun Temple",
+    "city": "Konark",
+    "state": "Odisha",
+    "country": "India",
+    "region": "East India",
+    "category": "Historical",
+    "description": "A UNESCO World Heritage Site designed in the form of a magnificent stone chariot.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "unesco",
+      "temple",
+      "heritage"
+    ]
+  },
+  {
+    "name": "Jagannath Temple",
+    "city": "Puri",
+    "state": "Odisha",
+    "country": "India",
+    "region": "East India",
+    "category": "Religious",
+    "description": "A major Hindu pilgrimage temple famous for the annual Rath Yatra festival.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "temple",
+      "pilgrimage",
+      "puri"
+    ]
+  },
+  {
+    "name": "Chilika Lake",
+    "city": "Satapada",
+    "state": "Odisha",
+    "country": "India",
+    "region": "East India",
+    "category": "Nature",
+    "description": "A large coastal lagoon known for migratory birds, scenic islands and Irrawaddy dolphins.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "November to February",
+    "entryFee": "Varies by activity",
+    "tags": [
+      "lake",
+      "birds",
+      "wildlife"
+    ]
+  },
+  {
+    "name": "Darjeeling Himalayan Railway",
+    "city": "Darjeeling",
+    "state": "West Bengal",
+    "country": "India",
+    "region": "East India",
+    "category": "Heritage",
+    "description": "A UNESCO-listed mountain railway famous for its historic toy train journeys.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "March to May",
+    "entryFee": "Varies by train and route",
+    "tags": [
+      "toy train",
+      "unesco",
+      "mountains"
+    ]
+  },
+  {
+    "name": "Sundarbans National Park",
+    "city": "Gosaba",
+    "state": "West Bengal",
+    "country": "India",
+    "region": "East India",
+    "category": "Wildlife",
+    "description": "A UNESCO World Heritage mangrove forest known for its rich biodiversity and Bengal tigers.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "November to February",
+    "entryFee": "Permits and tour charges apply",
+    "tags": [
+      "mangrove",
+      "wildlife",
+      "unesco"
+    ]
+  },
+  {
+    "name": "Bodh Gaya",
+    "city": "Bodh Gaya",
+    "state": "Bihar",
+    "country": "India",
+    "region": "East India",
+    "category": "Religious",
+    "description": "An important Buddhist pilgrimage destination associated with the enlightenment of Gautama Buddha.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "buddhism",
+      "pilgrimage",
+      "heritage"
+    ]
+  },
+  {
+    "name": "Tawang Monastery",
+    "city": "Tawang",
+    "state": "Arunachal Pradesh",
+    "country": "India",
+    "region": "East India",
+    "category": "Religious",
+    "description": "A historic Buddhist monastery set among the mountains of Arunachal Pradesh.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "March to October",
+    "entryFee": "Check locally",
+    "tags": [
+      "monastery",
+      "buddhism",
+      "mountains"
+    ]
+  },
+  {
+    "name": "Ajanta Caves",
+    "city": "Aurangabad",
+    "state": "Maharashtra",
+    "country": "India",
+    "region": "West India",
+    "category": "Historical",
+    "description": "UNESCO-listed ancient rock-cut caves famous for Buddhist paintings and sculptures.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "November to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "unesco",
+      "caves",
+      "buddhist"
+    ]
+  },
+  {
+    "name": "Ellora Caves",
+    "city": "Aurangabad",
+    "state": "Maharashtra",
+    "country": "India",
+    "region": "West India",
+    "category": "Historical",
+    "description": "A remarkable complex of rock-cut Buddhist, Hindu and Jain monuments.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "unesco",
+      "caves",
+      "heritage"
+    ]
+  },
+  {
+    "name": "Gateway of India",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "country": "India",
+    "region": "West India",
+    "category": "Historical",
+    "description": "An iconic waterfront monument overlooking the Arabian Sea in Mumbai.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "November to February",
+    "entryFee": "Free access",
+    "tags": [
+      "monument",
+      "mumbai",
+      "heritage"
+    ]
+  },
+  {
+    "name": "Statue of Unity",
+    "city": "Kevadia",
+    "state": "Gujarat",
+    "country": "India",
+    "region": "West India",
+    "category": "Monument",
+    "description": "A monumental statue dedicated to Sardar Vallabhbhai Patel near the Narmada River.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Varies by ticket type",
+    "tags": [
+      "statue",
+      "monument",
+      "gujarat"
+    ]
+  },
+  {
+    "name": "Sanchi Stupa",
+    "city": "Sanchi",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "region": "Central India",
+    "category": "Historical",
+    "description": "A UNESCO World Heritage Buddhist monument famous for its ancient stupas and gateways.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "unesco",
+      "buddhist",
+      "heritage"
+    ]
+  },
+  {
+    "name": "Bhimbetka Rock Shelters",
+    "city": "Bhojpur",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "region": "Central India",
+    "category": "Historical",
+    "description": "UNESCO-listed rock shelters containing prehistoric paintings and evidence of early human life.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "unesco",
+      "prehistoric",
+      "caves"
+    ]
+  },
+  {
+    "name": "Gwalior Fort",
+    "city": "Gwalior",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "region": "Central India",
+    "category": "Historical",
+    "description": "A historic hilltop fort known for its grand gates, palaces and detailed architecture.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "fort",
+      "history",
+      "architecture"
+    ]
+  },
+  {
+    "name": "Orchha Fort Complex",
+    "city": "Orchha",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "region": "Central India",
+    "category": "Historical",
+    "description": "A historic complex of palaces and temples set beside the Betwa River.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Check locally",
+    "tags": [
+      "fort",
+      "palace",
+      "heritage"
+    ]
+  },
+  {
+    "name": "Kanha National Park",
+    "city": "Mandla",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "region": "Central India",
+    "category": "Wildlife",
+    "description": "A renowned tiger reserve known for its forests, grasslands and diverse wildlife.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to June",
+    "entryFee": "Safari and permit charges apply",
+    "tags": [
+      "wildlife",
+      "tiger",
+      "safari"
+    ]
+  },
+  {
+    "name": "Bandhavgarh National Park",
+    "city": "Tala",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "region": "Central India",
+    "category": "Wildlife",
+    "description": "A popular wildlife reserve known for its tiger sightings and forest landscapes.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "October to June",
+    "entryFee": "Safari and permit charges apply",
+    "tags": [
+      "tiger",
+      "wildlife",
+      "forest"
+    ]
+  },
+  {
+    "name": "Pachmarhi",
+    "city": "Pachmarhi",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "region": "Central India",
+    "category": "Hill Station",
+    "description": "A scenic hill station known for waterfalls, caves and forested hills.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "October to June",
+    "entryFee": "Varies by attraction",
+    "tags": [
+      "hill station",
+      "waterfalls",
+      "nature"
+    ]
+  },
+  {
+    "name": "Kamakhya Temple",
+    "city": "Guwahati",
+    "state": "Assam",
+    "country": "India",
+    "region": "Northeast India",
+    "category": "Religious",
+    "description": "A famous hilltop temple dedicated to Goddess Kamakhya, overlooking the Brahmaputra River.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to April",
+    "entryFee": "Check locally",
+    "tags": [
+      "temple",
+      "pilgrimage",
+      "guwahati"
+    ]
+  },
+  {
+    "name": "Majuli Island",
+    "city": "Majuli",
+    "state": "Assam",
+    "country": "India",
+    "region": "Northeast India",
+    "category": "Nature",
+    "description": "A river island in the Brahmaputra known for its satras, culture and natural landscapes.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Varies by activity",
+    "tags": [
+      "island",
+      "culture",
+      "river"
+    ]
+  },
+  {
+    "name": "Elephant Falls",
+    "city": "Shillong",
+    "state": "Meghalaya",
+    "country": "India",
+    "region": "Northeast India",
+    "category": "Waterfall",
+    "description": "A beautiful multi-level waterfall surrounded by lush greenery near Shillong.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": false,
+    "bestTimeToVisit": "June to October",
+    "entryFee": "Check locally",
+    "tags": [
+      "waterfall",
+      "nature",
+      "shillong"
+    ]
+  },
+  {
+    "name": "Living Root Bridges",
+    "city": "Nongriat",
+    "state": "Meghalaya",
+    "country": "India",
+    "region": "Northeast India",
+    "category": "Nature",
+    "description": "Remarkable bridges formed from the living roots of rubber trees by local communities.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to April",
+    "entryFee": "Local charges may apply",
+    "tags": [
+      "root bridges",
+      "trekking",
+      "nature"
+    ]
+  },
+  {
+    "name": "Dawki River",
+    "city": "Dawki",
+    "state": "Meghalaya",
+    "country": "India",
+    "region": "Northeast India",
+    "category": "Nature",
+    "description": "A scenic river near the India-Bangladesh border known for its clear water and boating.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "November to April",
+    "entryFee": "Varies by activity",
+    "tags": [
+      "river",
+      "boating",
+      "nature"
+    ]
+  },
+  {
+    "name": "Loktak Lake",
+    "city": "Moirang",
+    "state": "Manipur",
+    "country": "India",
+    "region": "Northeast India",
+    "category": "Nature",
+    "description": "A remarkable freshwater lake famous for its floating vegetation islands called phumdis.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "October to March",
+    "entryFee": "Varies by activity",
+    "tags": [
+      "lake",
+      "wetland",
+      "nature"
+    ]
+  },
+  {
+    "name": "Dzukou Valley",
+    "city": "Viswema",
+    "state": "Nagaland",
+    "country": "India",
+    "region": "Northeast India",
+    "category": "Nature",
+    "description": "A beautiful valley known for rolling green hills, seasonal flowers and trekking trails.",
+    "image": "",
+    "gallery": [],
+    "popular": true,
+    "featured": true,
+    "bestTimeToVisit": "June to September",
+    "entryFee": "Entry and local charges may apply",
+    "tags": [
+      "valley",
+      "trekking",
+      "mountains"
+    ]
+  }
+]
