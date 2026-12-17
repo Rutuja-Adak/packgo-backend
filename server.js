@@ -23,14 +23,14 @@ dotenv.config();
 
 const app = express();
 
-// CORS configuration
 const allowedOrigins = [
   process.env.CLIENT_URL,
   process.env.ADMIN_URL,
+  "https://packgo-frontend.vercel.app",
+  "https://packgo-admin.vercel.app",
   "http://localhost:5173",
   "http://localhost:5174",
 ].filter(Boolean);
-
 app.use(
   cors({
     origin: (origin, callback) => {
